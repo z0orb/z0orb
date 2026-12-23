@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="./assets/akagi-banner.webp" width="100%" alt="IJN Akagi flight deck" />
+</p>
+
 <h1 align="center">Hi, I'm z0orb</h1>
 
 <p align="center">
   <b>Software Engineering student at Institut Teknologi Sepuluh Nopember (ITS), Surabaya.</b><br>
-  I build Android apps that mostly solve my own needs, small Windows tools, and I (try to) bring dead mobile games back to life, especially ones I loved to play as a kid.
+  WW2 Naval Aviation enthusiast, and I build Android apps that mostly solve my own needs, small Windows tools, and I (try to) bring some dead mobile games back to life, especially ones I loved to play as a kid.
 </p>
 
 <p align="center">
@@ -12,43 +16,6 @@
 </p>
 
 ---
-
-### 🛠️ What I've been building
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/z0orb/arel-wars-1-fan-revival">⚔️ Arel Wars 1 — Fan Revival</a></h4>
-      <p>Gamevil's 2012 tower-war RPG, patched to run <b>fully offline</b> on Android 5 to 16. Version 2 runs the original ARM32 game code in a small emulator inside the app, so it also works on <b>64-bit-only phones</b>.</p>
-      <p>
-        <img alt="release" src="https://img.shields.io/github/v/release/z0orb/arel-wars-1-fan-revival?style=flat-square&label=release&color=2ea44f">
-        <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-        <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
-      </p>
-      <sub>Reverse engineering · ARM emulation · APK patching</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/z0orb/akagi">🎧 Akagi</a></h4>
-      <p>A YouTube audio downloader and offline music player for Android. Save any video's audio as Opus or M4A and listen anywhere. No account, no ads, no tracking.</p>
-      <p>
-        <img alt="release" src="https://img.shields.io/github/v/release/z0orb/akagi?style=flat-square&label=release&color=4f7fd8">
-        <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-        <img alt="Jetpack Compose" src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
-      </p>
-      <sub>yt-dlp · Media3 · Jetpack Compose</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/z0orb/watchtower">🗼 Watchtower</a></h4>
-      <p>A Windows background service that <b>defends against ARP spoofing</b> (NetCut-style cut-offs) and <b>auto-recovers dropped connections</b> on home networks with one router and one ISP.</p>
-      <p>
-        <img alt="release" src="https://img.shields.io/github/v/release/z0orb/watchtower?style=flat-square&label=release&color=e3a008">
-        <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
-        <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white">
-      </p>
-      <sub>Networking · Npcap · Windows services</sub>
-    </td>
-  </tr>
-</table>
 
 ### 📚 Coursework and other projects
 
@@ -80,7 +47,7 @@
 ### ⚡ Off the clock
 
 - Currently digging into **reverse engineering** and old **ARM binaries**.
-- Underrail and RimWorld enthusiast.
+- Underrail and RimWorld player.
 - Open to collaborating on college projects.
 
 <p align="center"><sub>月月火水木金金</sub></p>
